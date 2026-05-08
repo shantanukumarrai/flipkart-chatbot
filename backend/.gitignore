@@ -1,7 +1,0 @@
-.env
-__pycache__/
-*.pyc
-chroma_db/
-flipkart_com-ecommerce_sample.csv
-node_modules/
-.vscode/
