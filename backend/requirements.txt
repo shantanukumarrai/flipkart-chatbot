@@ -1,0 +1,11 @@
+flask
+flask-cors
+langchain
+langchain-community
+langchain-openai
+chromadb
+python-dotenv
+sentence-transformers
+pandas
+prometheus-flask-exporter
+langgraph
